@@ -35,8 +35,8 @@ Gem::Specification.new do |spec|
   spec.add_dependency "faraday-follow_redirects", "~> 0.5"
   spec.add_dependency "faraday-retry", "~> 2.0"
   # 0.2.8 parses JSON bodies itself (yeptris) — the stack depends on it.
-  spec.add_dependency "lutaml-hal", "~> 0.2.8"
   spec.add_dependency "lutaml", "~> 0.12.0"
+  spec.add_dependency "lutaml-hal", "~> 0.2.8"
   spec.add_dependency "rainbow", "~> 3.1"
   spec.add_dependency "thor", "~> 1.5"
 
